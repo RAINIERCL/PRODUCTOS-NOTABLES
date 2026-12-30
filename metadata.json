@@ -1,0 +1,8 @@
+{
+  "name": " AlgeBlocks AI V4 BUENO",
+  "description": "Una herramienta interactiva de Algebra Tiles para aprender productos notables con la ayuda de IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
